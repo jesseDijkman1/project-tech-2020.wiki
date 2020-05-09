@@ -4,11 +4,11 @@ For my research I looked into a few dating websites that are considered a bit mo
 ## Overview
 | Name | Description | Benchmark |
 | ---- | ----------- | --------- |
-| E-Matching | A datingsite for the higher educated | Free (but not really), serious, monitored |
+| E-Matching | A datingsite for the higher educated | Free (but not really), serious, monitored | 
 | Parship | A datingsite for the higher educated | Expensive, psychological test, serious, average age of 30+, monitored |
 | Lexa | Free datingsite | Filters, free, swipe based app, not too serious |
 | Tinder | Free dating app, known for the swipe based matching | Casual, swipe based, free, playful, (can be fun) | 
-| Badoo | Free swipe based dating app | Casual, swipe based, free, playful, more serious than tinder |
+| Badoo | Free swipe based dating app | Casual, swipe based, free, playful, more serious than Tinder |
 
 ---
 
@@ -71,3 +71,7 @@ Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious b
 
 ##### Source(s):
 - Me
+
+---
+
+# Styleguide
