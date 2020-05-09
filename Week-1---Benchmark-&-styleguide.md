@@ -2,37 +2,21 @@
 For my research I looked into a few dating websites that are considered a bit more "serious". I myself have used Tinder and Badoo, which are the more mainstream dating apps. They all have they're own concept on how it works, some similarities.
 
 ## Overview
-| Name | Description |
-| ---- | ----------- |
-| E-Matching | A datingsite for highly educated people |
+| Name | Description | Benchmark |
+| ---- | ----------- | --------- |
+| E-Matching | A datingsite for highly educated people | Free (but not really), serious | 
 | Parship | .. |
 | Lexa | .. |
 | Tinder | .. |
 | Badoo | ..|
 
 ### E-matching
-A new profile goes through a validation check
-De profielen zijn betrouwbaar, want die worden goed gecheckd
 
-"Een unieke service van e-matching is dat je een maand persoonlijk advies bij je lidmaatschap kan krijgen"
-"Als een van de weinige datingsites biedt e-matching telefonische hulp aan."
-"Los van het feit dat men zich gratis kan inschrijven bij e-matching en daarbij 3 gratis contacten ontvangt moet er betaald worden als je van plan bent meer gebruik te maken van deze datingsite"
+E-matching is a datingsite that has been around for more than 10 years. When you sign up, your profile is checked and validated. This should make the profiles more reliable and trustworthy. One of their unique services is the possibility to get a months worth of dating advice. And as one of the few datingsites they have a customer service line which you can call.
+And when you sign up for free you get 3 free contact, which you can extend by paying.
 
-Prijzen
-1 maand doorlopend € 19,95 pm
-3 maandeneenmalig € 49,95 (16% korting)
-6 maandeneenmalig € 79,95 (33% korting)
-9 maandeneenmalig € 99,95 (44% korting)
+Although E-matching has a lot of negative comments, mostly about the inactive profiles and arrogant people. On the websites _https://datingopinternet.nl_ they have an average rating of 2 stars (out of 5).
 
-**Pros:**
-- 3 gratis contacten
-- Telefonisch contact
-- Persoonlijk date advies
-
-**Cons:**
-- Alleen gericht voor Hoger opgeleiden
-
----
-##### Sources:
+##### Source:
 - https://datingopinternet.nl/hoger-opgeleiden-datingsites/e-matching
 
