@@ -75,4 +75,5 @@ Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious b
 ---
 
 # Styleguide
+This styleguide roughly reflects what it's all about. Because it's a dating site, it should look like one, thus the red color and icons that are based on the heart icon, expect the settings icon. Use a more playful and decorative heading to keep it more "fun" and interesting. Also doesn't make it too serious.
 ![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png)
