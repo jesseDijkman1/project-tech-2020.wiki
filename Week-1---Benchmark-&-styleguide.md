@@ -75,4 +75,4 @@ Just lik Tinder, Badoo is a free swipe based dating app. It's not very serious b
 ---
 
 # Styleguide
-![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.pdf)
+![Styleguide](https://github.com/jesseDijkman1/project-tech-2020/blob/master/wiki_assets/Styleguide-pt.png)
